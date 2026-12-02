@@ -1,29 +1,26 @@
-# Stockings & Footjob Daily — 2026-12-01
+# Stockings & Footjob Daily — 2026-12-02
 
-共 **23** 部符合條件。
+共 **20** 部符合條件。
 
 | 來源 | 標題 | 時長 | 觀看 | 上傳 | 命中關鍵字 | 連結 |
 |---|---|---|---|---|---|---|
-| eporner | Ripped Stockings Foot JOI | 6.2m | 7 | - | stockings | [link](https://www.eporner.com/video-MMJEwbkKsJe/ripped-stockings-foot-joi/) |
-| eporner | Super Hot Stockings Booty Milf Bitch | 14.4m | 39 | - | stockings | [link](https://www.eporner.com/video-nZEhvGaqdj5/super-hot-stockings-booty-milf-bitch/) |
-| eporner | Ultra Sexy In White Panties And Red Stockings | 7.5m | 359 | - | stockings | [link](https://www.eporner.com/video-Jbg6pggUSgx/ultra-sexy-in-white-panties-and-red-stockings/) |
-| eporner | Super Slut In Stockings | 11.7m | 303 | - | stockings | [link](https://www.eporner.com/video-pTCuS3IOKzV/super-slut-in-stockings/) |
-| eporner | Skyscraper Sex In Stockings AI Generated | 5.4m | 19 | - | stockings | [link](https://www.eporner.com/video-iESGq9g92eN/skyscraper-sex-in-stockings-ai-generated/) |
-| eporner | Ameri Ichinose Takes A Deep Creampie In Sexy Stockings After A Blowjob | 7.5m | 117 | - | stockings | [link](https://www.eporner.com/video-NrpDsAZbz40/ameri-ichinose-takes-a-deep-creampie-in-sexy-stockings-after-a-blowjob/) |
-| eporner | Brunette and Blonde Tease Each Other With Stockings | 10.8m | 398 | - | stockings | [link](https://www.eporner.com/video-o250HDmyFYt/brunette-and-blonde-tease-each-other-with-stockings/) |
-| eporner | Blonde Lady In Floral Pantyhose | 21.1m | 598 | - | pantyhose | [link](https://www.eporner.com/video-YD9PFVmy4aI/blonde-lady-in-floral-pantyhose/) |
-| eporner | Schoolgirl Uniform Chick Teases With Footjob And Face Sitting | 8.8m | 395 | - | footjob | [link](https://www.eporner.com/video-ryhPf3yrs2o/schoolgirl-uniform-chick-teases-with-footjob-and-face-sitting/) |
-| eporner | Mistress Uses Footjob And Face Sitting On Submissive | 9.0m | 467 | - | footjob | [link](https://www.eporner.com/video-60OZthn7rwX/mistress-uses-footjob-and-face-sitting-on-submissive/) |
-| eporner | Blonde AI Babe Kendall Pierce Compilation Vol. V: Masturbation, Blowjob, Footjob And Deepthroat | 8.3m | 374 | - | footjob | [link](https://www.eporner.com/video-JmyTCVilmU4/blonde-ai-babe-kendall-pierce-compilation-vol-v-masturbation-blowjob-footjob-and-deepthroat/) |
-| eporner | French Nylon Slut 11 - Pantyhose Encasement Sex | 37.3m | 371 | - | pantyhose | [link](https://www.eporner.com/video-hGm1f3uetHk/french-nylon-slut-11-pantyhose-encasement-sex/) |
-| eporner | Japanese Pantyhose Wife 140 - Horny Wife Fucks Strangers In Public Toilet And Metro | 64.7m | 1,084 | - | pantyhose | [link](https://www.eporner.com/video-EPKE8QZvcs6/japanese-pantyhose-wife-140-horny-wife-fucks-strangers-in-public-toilet-and-metro/) |
-| eporner | Nordic Nylon Nymphs 27 - Rikka Seamless Pantyhose Sensations | 64.6m | 105 | - | pantyhose | [link](https://www.eporner.com/video-eYaNeWJWfEu/nordic-nylon-nymphs-27-rikka-seamless-pantyhose-sensations/) |
-| eporner | Japanese Pantyhose Wife 134   Sex Crazed Nymphomaniac Wife (full Movie) | 118.3m | 1,666 | - | pantyhose | [link](https://www.eporner.com/video-XMxtmWn1I66/japanese-pantyhose-wife-134-sex-crazed-nymphomaniac-wife-full-movie/) |
-| eporner | Sluty Bbw In Sexy Tights | 13.2m | 596 | - | tights | [link](https://www.eporner.com/video-ZvMLZyVvjjQ/sluty-bbw-in-sexy-tights/) |
-| eporner | Granny In Sexy Tights | 13.5m | 34 | - | tights | [link](https://www.eporner.com/video-nUqxxuLvONI/granny-in-sexy-tights/) |
-| eporner | Naughty Blondie In Red Pantyhose Takes Dick | 25.2m | 719 | - | pantyhose | [link](https://www.eporner.com/video-aRgydsflfn7/naughty-blondie-in-red-pantyhose-takes-dick/) |
-| eporner | Brunette Teases In Ripped Tights Before Getting Pounded By Ebony Man | 52.2m | 1,611 | - | tights | [link](https://www.eporner.com/video-tBEFNqxrzaD/brunette-teases-in-ripped-tights-before-getting-pounded-by-ebony-man/) |
-| eporner | Lovely Teen In Tights Gives Great Footjob | 18.2m | 82 | - | tights, footjob | [link](https://www.eporner.com/video-DblDehm9Cli/lovely-teen-in-tights-gives-great-footjob/) |
-| eporner | This MILF In Crimson Lingerie And Tights Rails A Ginormous Bone In Various Positions | 10.8m | 771 | - | tights | [link](https://www.eporner.com/video-M3pPXCEiuM4/this-milf-in-crimson-lingerie-and-tights-rails-a-ginormous-bone-in-various-positions/) |
-| eporner | Schoolgirl In Uniform And Black Pantyhose Having Steamy Sex - Nami Asami | 131.2m | 260 | - | pantyhose | [link](https://www.eporner.com/video-OZvkPIvsPiZ/schoolgirl-in-uniform-and-black-pantyhose-having-steamy-sex-nami-asami/) |
-| eporner | Beautiful Legs Pantyhose Flight Attendant No Panty Flight   Misaki Hikari | 127.4m | 819 | - | pantyhose | [link](https://www.eporner.com/video-oz9R1KwvYx4/beautiful-legs-pantyhose-flight-attendant-no-panty-flight-misaki-hikari/) |
+| eporner | My Sweet Ebony Lissetlong In Sexy Black Stockings | 8.2m | 24 | - | stockings | [link](https://www.eporner.com/video-hJ50UPuPDmP/my-sweet-ebony-lissetlong-in-sexy-black-stockings/) |
+| eporner | Eririka Katagiri's Intense Asian Blowjob And Hardcore Fuck In Stockings | 8.0m | 144 | - | stockings | [link](https://www.eporner.com/video-3LEVeyQWCZe/eririka-katagiri-s-intense-asian-blowjob-and-hardcore-fuck-in-stockings/) |
+| eporner | Maki Mizusawa's Office Creampie Threesome In Stockings | 8.1m | 134 | - | stockings | [link](https://www.eporner.com/video-5gc4vZlbHSR/maki-mizusawa-s-office-creampie-threesome-in-stockings/) |
+| eporner | High Heel Stockings JOI | 3.9m | 9 | - | stockings | [link](https://www.eporner.com/video-ABMPqQgZ18x/high-heel-stockings-joi/) |
+| eporner | Masturbating In Heels And Stockings | 6.0m | 66 | - | stockings | [link](https://www.eporner.com/video-1ChVYRZjuYu/masturbating-in-heels-and-stockings/) |
+| eporner | Yui Oba's Intense Blowjob Leads To Wild Stockings Sex | 7.6m | 107 | - | stockings | [link](https://www.eporner.com/video-IruBFDkBdjw/yui-oba-s-intense-blowjob-leads-to-wild-stockings-sex/) |
+| eporner | Teacher Masturbates To Hentai In Torn Stockings | 7.9m | 139 | - | stockings | [link](https://www.eporner.com/video-wP6BMMFTlEF/teacher-masturbates-to-hentai-in-torn-stockings/) |
+| eporner | Gorgeous Busty Italian Escort In Stockings & Heel Shoes Ass Pounded By An Enormous Dick | 29.5m | 1,176 | - | stockings | [link](https://www.eporner.com/video-jyiNerB6FT2/gorgeous-busty-italian-escort-in-stockings-heel-shoes-ass-pounded-by-an-enormous-dick/) |
+| eporner | Tsubasa Aihara's Japanese Blowjob And Pussy Pounding In Stockings | 8.1m | 127 | - | stockings | [link](https://www.eporner.com/video-MamQ1gue7Iz/tsubasa-aihara-s-japanese-blowjob-and-pussy-pounding-in-stockings/) |
+| eporner | Cute Sexy Maid With A Superb Ass Gives A Nice Footjob To Black Boss & Gets Fucked | 22.4m | 442 | - | footjob | [link](https://www.eporner.com/video-y3p4nLWthvD/cute-sexy-maid-with-a-superb-ass-gives-a-nice-footjob-to-black-boss-gets-fucked/) |
+| eporner | Japanese Nylon Footjob | 12.2m | 293 | - | footjob | [link](https://www.eporner.com/video-DzKQDvNbACu/japanese-nylon-footjob/) |
+| eporner | Mommy Footjob | 9.4m | 8 | - | footjob | [link](https://www.eporner.com/video-tHCg5zTzgNc/mommy-footjob/) |
+| eporner | Granny Tights Pulled Down And Fucked Hard | 17.7m | 444 | - | tights | [link](https://www.eporner.com/video-ieCLzpKTvTW/granny-tights-pulled-down-and-fucked-hard/) |
+| eporner | Sluty Bbw In Sexy Tights | 13.2m | 755 | - | tights | [link](https://www.eporner.com/video-ZvMLZyVvjjQ/sluty-bbw-in-sexy-tights/) |
+| eporner | Granny In Sexy Tights | 13.5m | 66 | - | tights | [link](https://www.eporner.com/video-nUqxxuLvONI/granny-in-sexy-tights/) |
+| eporner | Naughty Blondie In Red Pantyhose Takes Dick | 25.2m | 770 | - | pantyhose | [link](https://www.eporner.com/video-aRgydsflfn7/naughty-blondie-in-red-pantyhose-takes-dick/) |
+| eporner | Brunette Teases In Ripped Tights Before Getting Pounded By Ebony Man | 52.2m | 1,754 | - | tights | [link](https://www.eporner.com/video-tBEFNqxrzaD/brunette-teases-in-ripped-tights-before-getting-pounded-by-ebony-man/) |
+| eporner | Lovely Teen In Tights Gives Great Footjob | 18.2m | 94 | - | tights, footjob | [link](https://www.eporner.com/video-DblDehm9Cli/lovely-teen-in-tights-gives-great-footjob/) |
+| eporner | Schoolgirl In Uniform And Black Pantyhose Having Steamy Sex - Nami Asami | 131.2m | 271 | - | pantyhose | [link](https://www.eporner.com/video-OZvkPIvsPiZ/schoolgirl-in-uniform-and-black-pantyhose-having-steamy-sex-nami-asami/) |
+| eporner | Beautiful Legs Pantyhose Flight Attendant No Panty Flight   Misaki Hikari | 127.4m | 865 | - | pantyhose | [link](https://www.eporner.com/video-oz9R1KwvYx4/beautiful-legs-pantyhose-flight-attendant-no-panty-flight-misaki-hikari/) |
